@@ -1,4 +1,4 @@
-# jobs-now-mcp-server
+# jobs.now MCP server
 
 MCP server for [jobs.now](https://www.jobs.now) — a hidden job market board featuring H1B PERM sponsorship roles from major US companies (jobs not typically posted on LinkedIn/Indeed).
 
